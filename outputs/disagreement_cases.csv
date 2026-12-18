@@ -1,0 +1,24 @@
+sid,field,month,city,accounts
+2be0d6e1e9a8d23,Highest Injury Severity Alleged,OCT-2021,San Francisco,Waymo LLC: No Injuries Reported | Waymo LLC: Minor | Transdev Alternative Services: No Injuries Reported
+77ba86fa433a2c4,Crash With,MAR-2025,Los Angeles,Waymo LLC: Passenger Car | Waymo LLC: SUV
+9fc2807aedfa970,Crash With,MAR-2025,Odessa,Kodiak Robotics: Pickup Truck | PACCAR Incorporated: Heavy Truck
+aeb0ef282584e35,Crash With,OCT-2021,Fremont,Pony.ai: Other Fixed Object | Pony.ai: Other Fixed Object | Hyundai Motor America: Pole / Tree
+0348df51e94570a,SV Precrash Speed (MPH),JAN-2022,San Francisco,Waymo LLC: 0.0 | Waymo LLC: 1.0
+baeffc44f80381e,SV Precrash Speed (MPH),AUG-2021,Mammoth,"Beep, Inc.: 7.0 | Local Motors Industries: 6.0"
+0348df51e94570a,SV Pre-Crash Movement,JAN-2022,San Francisco,Waymo LLC: Stopped | Waymo LLC: Proceeding Straight
+27528ff2c99e583,SV Pre-Crash Movement,OCT-2022,San Francisco,Waymo LLC: Making Right Turn | Transdev Alternative Services: Proceeding Straight
+5e8ac7239468e4d,SV Pre-Crash Movement,MAR-2023,Weatherford,"Aurora Operations, Inc.: Proceeding Straight | PACCAR Incorporated: Lane / Road Departure"
+77ba86fa433a2c4,SV Pre-Crash Movement,MAR-2025,Los Angeles,Waymo LLC: Proceeding Straight | Waymo LLC: Parked
+58ed5a4d4e93504,CP Pre-Crash Movement,FEB-2025,Thackerville,Kodiak Robotics: Proceeding Straight | PACCAR Incorporated: Lane / Road Departure
+77ba86fa433a2c4,CP Pre-Crash Movement,MAR-2025,Los Angeles,Waymo LLC: Traveling Wrong Way | Waymo LLC: Proceeding Straight
+e0cdab99aaf1a1f,CP Pre-Crash Movement,MAR-2022,Los Angeles,"Robert Bosch, LLC: Stopped | Mercedes-Benz USA, LLC: Parked"
+59513ab6ced8ed3,Lighting,DEC-2021,San Francisco,Waymo LLC: Daylight | Waymo LLC: Daylight | Transdev Alternative Services: Dark - Lighted
+623cbe4cd511622,Lighting,MAR-2023,San Francisco,"Cruise LLC: Dark - Lighted | General Motors, LLC: Dawn / Dusk"
+8f5dc21a34007ed,Lighting,NOV-2021,Phoenix,Waymo LLC: Dark - Lighted | Waymo LLC: Dark - Lighted | Transdev Alternative Services: Daylight
+77ba86fa433a2c4,Incident Time (24:00),MAR-2025,Los Angeles,Waymo LLC: 12:44 | Waymo LLC: 12:57
+8910341f6eceb78,Incident Time (24:00),AUG-2023,Orlando,"Beep, Inc.: 12:54 | Beep, Inc.: 13:54"
+92b7354aa48b3bd,Incident Time (24:00),JUN-2024,Jacksonville,"Beep, Inc.: 13:57 | Oxbotica: 13:51"
+c397f44794adc7e,Incident Time (24:00),MAY-2025,Las Vegas,Motional: 20:23 | Hyundai Motor America: 08:23
+84d4fa517d86789,Within ODD?,NOV-2022,San Jose,"NVIDIA CORP: Yes | Mercedes-Benz USA, LLC: No, see Narrative"
+aeb0ef282584e35,Within ODD?,OCT-2021,Fremont,"Pony.ai: Yes | Pony.ai: Yes | Hyundai Motor America: No, see Narrative"
+baeffc44f80381e,Within ODD?,AUG-2021,Mammoth,"Beep, Inc.: No, see Narrative | Local Motors Industries: Yes"

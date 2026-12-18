@@ -1,0 +1,49 @@
+{
+  "reports_latest": {
+    "2021-2025": 1899,
+    "current": 1745
+  },
+  "linked_crashes": {
+    "2021-2025": 363,
+    "current": 1
+  },
+  "linked_reports": {
+    "2021-2025": 742,
+    "current": 2
+  },
+  "who_tells_the_story": {
+    "both": 191,
+    "operator only": 161,
+    "neither": 10,
+    "other party only": 1
+  },
+  "median_similarity_waymo_transdev": 0.856,
+  "reports_revised": 357,
+  "severity_changes": {
+    "same": 322,
+    "raised": 14,
+    "to or from Unknown": 14,
+    "lowered": 7
+  },
+  "field_conflict_pct": {
+    "SV Pre-Crash Movement": 1.1,
+    "Incident Time (24:00)": 1.1,
+    "CP Pre-Crash Movement": 0.8,
+    "Crash With": 0.8,
+    "Lighting": 0.8,
+    "Within ODD?": 0.8,
+    "SV Precrash Speed (MPH)": 0.6,
+    "Highest Injury Severity Alleged": 0.3
+  },
+  "field_gap_pct": {
+    "SV Pre-Crash Movement": 0.6,
+    "Incident Time (24:00)": 0.6,
+    "CP Pre-Crash Movement": 0.3,
+    "Crash With": 0.6,
+    "Lighting": 0.8,
+    "Within ODD?": 41.6,
+    "SV Precrash Speed (MPH)": 1.7,
+    "Highest Injury Severity Alleged": 1.1
+  },
+  "disagreement_cases": 23
+}

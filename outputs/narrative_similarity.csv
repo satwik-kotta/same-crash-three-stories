@@ -1,0 +1,202 @@
+sid,parties,similarity
+01a0825772194e1,Transdev Alternative Services + Waymo LLC,0.924
+0348df51e94570a,Waymo LLC,0.883
+036be89379840a4,Transdev Alternative Services + Waymo LLC,0.93
+03ad388e6676c05,May Mobility + Toyota Motor Engineering & Manufacturing,0.048
+03d5dd9340f2d40,Transdev Alternative Services + Waymo LLC,0.785
+04f2cedde6aabb4,Argo AI + Ford Motor Company,0.92
+0840f6bd96c46ca,Transdev Alternative Services + Waymo LLC,0.129
+0bbd9f4a21e80a6,Argo AI + Ford Motor Company,0.892
+0c7e3f0ce19fb32,Hyundai Motor America + Motional,0.771
+0cb307e3099fa7e,Transdev Alternative Services + Waymo LLC,0.835
+112c82a378bbe3f,Transdev Alternative Services + Waymo LLC,0.867
+1247cf7e78f61f6,Kodiak Robotics + PACCAR Incorporated,0.917
+1255ba62145d6e6,Transdev Alternative Services + Waymo LLC,0.819
+15e150e3f8f22d0,Argo AI + Ford Motor Company,0.794
+16261e64b50feb6,Transdev Alternative Services + Waymo LLC,0.943
+17c618d238f493f,Transdev Alternative Services + Waymo LLC,0.859
+188a9149e534fe8,Transdev Alternative Services + Waymo LLC,0.816
+18b6569f303f7e1,Transdev Alternative Services + Waymo LLC,0.93
+192521d01c49ce2,Transdev Alternative Services + Waymo LLC,0.932
+1988e25397f633d,Transdev Alternative Services + Waymo LLC,0.938
+19bef0b9be25744,Argo AI + Ford Motor Company,0.955
+1ab108e2dabaab4,Transdev Alternative Services + Waymo LLC,0.939
+1dacdcc3d3d698e,Transdev Alternative Services + Waymo LLC,0.823
+1ddae575afe5d5a,Easymile Inc. + First Transit,0.994
+1fbb1b06277fa39,"Aurora Operations, Inc. + PACCAR Incorporated",0.559
+21a6afd753cdcd5,Argo AI + Ford Motor Company,0.923
+21b81cebac44141,Transdev Alternative Services + Waymo LLC,0.866
+237da70b740eca7,Transdev Alternative Services + Waymo LLC,0.721
+242678102337149,"Aurora Operations, Inc. + PACCAR Incorporated",1.0
+27528ff2c99e583,Transdev Alternative Services + Waymo LLC,0.803
+276c44175c4e6fa,Hyundai Motor America + Motional,0.955
+2be0d6e1e9a8d23,Transdev Alternative Services + Waymo LLC,0.952
+2d4a3a2b53be493,Transdev Alternative Services + Waymo LLC,0.943
+2e10aa5924c3a69,Hyundai Motor America + Motional,0.933
+2ef7294be596ddb,Kodiak Robotics + PACCAR Incorporated,0.856
+2fa56e3fae57fff,Hyundai Motor America + Motional,0.965
+31698dec0f30d7d,Transdev Alternative Services + Waymo LLC,0.875
+3325b810acc75a3,Transdev Alternative Services + Waymo LLC,0.362
+346b753bc1fc685,Argo AI + Ford Motor Company,0.924
+379fa369488a397,May Mobility + Toyota Motor Engineering & Manufacturing,0.024
+382e76b026b6400,Transdev Alternative Services + Waymo LLC,0.884
+384e51a74ec101e,Transdev Alternative Services + Waymo LLC,0.798
+38b526747d0f6d0,Transdev Alternative Services + Waymo LLC,0.813
+38c8a93b3f13949,Argo AI + Ford Motor Company,0.777
+3959ce860893cce,"Aurora Operations, Inc. + PACCAR Incorporated",0.995
+39987aac7f64fd3,"Aurora Operations, Inc. + PACCAR Incorporated",1.0
+3b95fade2333295,May Mobility + Toyota Motor Engineering & Manufacturing,0.026
+3ba6e26d74e6f93,Hyundai Motor America + Motional,0.945
+3e2bdafd3d96829,"Daimler Trucks North America, LLC + TORC Robotics, Inc.",0.853
+3ff142802a5fce9,Transdev Alternative Services + Waymo LLC,0.824
+40a6c193304ddb4,"Aurora Operations, Inc. + PACCAR Incorporated",0.981
+439627d9d2569d4,Transdev Alternative Services + Waymo LLC,0.75
+45f715e92eb4757,Transdev Alternative Services + Waymo LLC,0.915
+460289782aa5d13,"Aurora Operations, Inc. + PACCAR Incorporated",0.976
+462947832bd2caa,Transdev Alternative Services + Waymo LLC,0.932
+469cd8d228115fc,Transdev Alternative Services + Waymo LLC,0.889
+46e037718707dda,Transdev Alternative Services + Waymo LLC,0.821
+488a8ae4eedfb82,Transdev Alternative Services + Waymo LLC,0.275
+4ce5e32b26da9ff,Hyundai Motor America + Motional,0.953
+4da91e509f90137,Transdev Alternative Services + Waymo LLC,0.858
+4e4a38ea028e125,Transdev Alternative Services + Waymo LLC,0.793
+50c30db70309820,"Aurora Operations, Inc. + PACCAR Incorporated",0.992
+528bba0c1e9460a,"Beep, Inc.",0.947
+558988ec035939d,May Mobility + Toyota Motor Engineering & Manufacturing,0.05
+5628c7d47cd45e9,Transdev Alternative Services + Waymo LLC,0.832
+58ed5a4d4e93504,Kodiak Robotics + PACCAR Incorporated,0.414
+593c74a00dde78e,Transdev Alternative Services + Waymo LLC,0.855
+59513ab6ced8ed3,Transdev Alternative Services + Waymo LLC,0.911
+59d489f93e681d4,"Navistar, Inc. + TuSimple",0.738
+5ab71fb3ca70aad,Transdev Alternative Services + Waymo LLC,0.815
+5bb5073dab94bae,Transdev Alternative Services + Waymo LLC,0.856
+5e8ac7239468e4d,"Aurora Operations, Inc. + PACCAR Incorporated",0.993
+5ecd17ff9881950,Transdev Alternative Services + Waymo LLC,0.865
+608483a735c3efb,Transdev Alternative Services + Waymo LLC,0.836
+61933601d199eeb,Transdev Alternative Services + Waymo LLC,0.877
+61aad41dac56bc1,Transdev Alternative Services + Waymo LLC,0.917
+6362e91ed386c55,Transdev Alternative Services + Waymo LLC,0.514
+66ee1d58acd3680,"Daimler Trucks North America, LLC + TORC Robotics, Inc.",0.945
+670484ffbbaf0e4,Hyundai Motor America + Motional,0.67
+67a8aed333e7a9d,Transdev Alternative Services + Waymo LLC,0.075
+69fffbcf0147ff7,Transdev Alternative Services + Waymo LLC,0.807
+6c37f91fda20d45,Transdev Alternative Services + Waymo LLC,0.171
+6eb8a5394a4b5cc,"Aurora Operations, Inc. + PACCAR Incorporated",0.999
+6eefb6c4b33df9d,Transdev Alternative Services + Waymo LLC,0.867
+6f2cffa37c36b66,Waymo LLC,0.925
+7014e194a75b369,Transdev Alternative Services + Waymo LLC,0.865
+71ebd2790c0a3b9,Transdev Alternative Services + Waymo LLC,0.811
+71f056b0e3d848a,Transdev Alternative Services + Waymo LLC,0.953
+729291cbc185f73,Transdev Alternative Services + Waymo LLC,0.325
+72fb4226e3fbbf1,Transdev Alternative Services + Waymo LLC,0.834
+765d2c91289bd7f,Transdev Alternative Services + Waymo LLC,0.844
+76e5d31295af2c3,"Aurora Operations, Inc. + PACCAR Incorporated",1.0
+77b0e0470ca0a8a,Transdev Alternative Services + Waymo LLC,0.825
+77ba86fa433a2c4,Waymo LLC,0.62
+7b74a49eb5027b6,Transdev Alternative Services + Waymo LLC,0.74
+7c0c1b1cf93259f,Transdev Alternative Services + Waymo LLC,0.895
+7e4946ffe5ce559,Transdev Alternative Services + Waymo LLC,0.858
+7e9b9cd2a74e8fc,Transdev Alternative Services + Waymo LLC,0.95
+7efef5aa622ea74,Transdev Alternative Services + Waymo LLC,0.892
+7f5142da0d24ab5,Transdev Alternative Services + Waymo LLC,0.933
+7fb8af01e45e543,May Mobility + Toyota Motor Engineering & Manufacturing,0.03
+803359be848aa10,Waymo LLC,0.949
+80fa8ac15954395,Argo AI + Ford Motor Company,0.948
+811ca85e59b1678,Transdev Alternative Services + Waymo LLC,0.941
+8298ed805404448,Transdev Alternative Services + Waymo LLC,0.84
+837ba2955e69b46,Transdev Alternative Services + Waymo LLC,0.78
+842ae816e7999c5,Transdev Alternative Services + Waymo LLC,0.969
+84d4fa517d86789,"Mercedes-Benz USA, LLC + NVIDIA CORP",0.992
+84e175a3c826442,Transdev Alternative Services + Waymo LLC,0.794
+8563d4571c2a4f2,Kodiak Robotics + PACCAR Incorporated,0.999
+857232881f1c3c0,Transdev Alternative Services + Waymo LLC,0.921
+8889dbfa87b1a25,Hyundai Motor America + Motional,0.892
+8910341f6eceb78,"Beep, Inc.",0.043
+8a1786924262b79,Transdev Alternative Services + Waymo LLC,0.877
+8c56b788577d262,Transdev Alternative Services + Waymo LLC,0.856
+8d5de51bc775cac,Transdev Alternative Services + Waymo LLC,0.911
+8db2e10c839c6b3,Waymo LLC,0.94
+8f3b21803d476fa,Transdev Alternative Services + Waymo LLC,0.823
+8f5dc21a34007ed,Transdev Alternative Services + Waymo LLC,0.93
+90144b3b43ae60a,Transdev Alternative Services + Waymo LLC,0.937
+91bc2053ec7b4b5,Transdev Alternative Services + Waymo LLC,0.952
+922887c7b03509c,Transdev Alternative Services + Waymo LLC,0.636
+92abe0be65a945a,Transdev Alternative Services + Waymo LLC,0.859
+92adaa2cfbab458,Transdev Alternative Services + Waymo LLC,0.931
+930d0910bc2916c,Transdev Alternative Services + Waymo LLC,0.859
+93ff2213b39d943,Transdev Alternative Services + Waymo LLC,0.841
+951dadb865d98c2,Transdev Alternative Services + Waymo LLC,0.914
+98c716bb1e4b79b,Transdev Alternative Services + Waymo LLC,0.927
+9988693979353b9,Transdev Alternative Services + Waymo LLC,0.938
+9be5431de5dfbd1,Transdev Alternative Services + Waymo LLC,0.75
+9c0c60f2cb1f322,Transdev Alternative Services + Waymo LLC,0.813
+9c542b98eb35e88,Transdev Alternative Services + Waymo LLC,0.784
+9d43f7feeb9350e,Transdev Alternative Services + Waymo LLC,0.758
+9e74529d3141c94,Transdev Alternative Services + Waymo LLC,0.832
+9ea9103079881a1,Transdev Alternative Services + Waymo LLC,0.846
+9fc2807aedfa970,Kodiak Robotics + PACCAR Incorporated,0.994
+a0c5ba77c698760,Transdev Alternative Services + Waymo LLC,0.92
+a2d260068d10cc9,Transdev Alternative Services + Waymo LLC,0.947
+a2f72a0435b1c3e,Transdev Alternative Services + Waymo LLC,0.442
+a386703bc6498b9,Transdev Alternative Services + Waymo LLC,0.891
+a4f3fd3c322db7a,Transdev Alternative Services + Waymo LLC,0.766
+a71893002843d10,Transdev Alternative Services + Waymo LLC,0.882
+a9b321d03f6693c,Transdev Alternative Services + Waymo LLC,0.817
+aeb0ef282584e35,Hyundai Motor America + Pony.ai,0.439
+afac5d277fdfeb9,Transdev Alternative Services + Waymo LLC,0.559
+b223e677151596a,Transdev Alternative Services + Waymo LLC,0.903
+b42deb39142d807,Hyundai Motor America + Motional,0.938
+b4618f349040cbb,Transdev Alternative Services + Waymo LLC,0.88
+b6f8c5a9a4cdd22,"Aurora Operations, Inc. + PACCAR Incorporated",1.0
+b90c9dd7320e24f,Transdev Alternative Services + Waymo LLC,0.845
+b9b7ee2401f7557,Transdev Alternative Services + Waymo LLC,0.778
+baeffc44f80381e,"Beep, Inc. + Local Motors Industries",0.992
+bc3cf43a88e0c67,Transdev Alternative Services + Waymo LLC,0.929
+bd4f1d59062450f,Transdev Alternative Services + Waymo LLC,0.757
+c0aefb7adffb8c7,Transdev Alternative Services + Waymo LLC,0.831
+c36f348e47b1a50,Transdev Alternative Services + Waymo LLC,0.837
+c397f44794adc7e,Hyundai Motor America + Motional,0.229
+c548615e4cd4ee2,Transdev Alternative Services + Waymo LLC,0.856
+c882936e5c7827a,Transdev Alternative Services + Waymo LLC,0.919
+c91c64b514e62f5,Transdev Alternative Services + Waymo LLC,0.857
+c989ea2a212f067,"Aurora Operations, Inc. + PACCAR Incorporated",0.995
+ca46961b61f690a,Waymo LLC,0.919
+ca841a9f6911534,Transdev Alternative Services + Waymo LLC,0.951
+ca8c63af9d4185b,Transdev Alternative Services + Waymo LLC,0.85
+d03b4dcbf3cd3bd,Transdev Alternative Services + Waymo LLC,0.882
+d088b81d0aea602,Transdev Alternative Services + Waymo LLC,0.839
+d0d33333ba895d5,May Mobility + Toyota Motor Engineering & Manufacturing,0.74
+d1097c7706589a9,Kodiak Robotics + PACCAR Incorporated,0.931
+d19af670c688241,Transdev Alternative Services + Waymo LLC,0.945
+d3012e172ec954c,Transdev Alternative Services + Waymo LLC,0.827
+d4c09da0782938d,Transdev Alternative Services + Waymo LLC,0.52
+d54f3de7649b381,Transdev Alternative Services + Waymo LLC,0.796
+d5770d65e2e965b,Transdev Alternative Services + Waymo LLC,0.856
+d5901cab90a4303,Transdev Alternative Services + Waymo LLC,0.921
+d67503382bbf356,"Aurora Operations, Inc. + PACCAR Incorporated",0.995
+d91c576aa55da63,Transdev Alternative Services + Waymo LLC,0.8
+db8ad4a77a26bd8,Transdev Alternative Services + Waymo LLC,0.937
+df4cd7fa084bc3e,"Daimler Trucks North America, LLC + TORC Robotics, Inc.",0.995
+e0563b63e1a8347,Transdev Alternative Services + Waymo LLC,0.83
+e4608ed0f7e2519,Argo AI + Ford Motor Company,0.935
+e4a702ec9aac629,"Aurora Operations, Inc. + PACCAR Incorporated",0.954
+e6e94b9e10d5c39,Transdev Alternative Services + Waymo LLC,0.799
+e6fdd97cb301d10,Transdev Alternative Services + Waymo LLC,0.877
+e7bf60f9e5a76ca,Transdev Alternative Services + Waymo LLC,0.808
+e994365318af0a9,Transdev Alternative Services + Waymo LLC,0.852
+ea43ae9eed8d13b,"Aurora Operations, Inc. + PACCAR Incorporated",1.0
+eaaa32d19d1c43f,Transdev Alternative Services + Waymo LLC,0.868
+eb89a7c26f836d3,Transdev Alternative Services + Waymo LLC,0.864
+ee3530ef1c1d0eb,Transdev Alternative Services + Waymo LLC,0.866
+ef640dbe91eb562,Transdev Alternative Services + Waymo LLC,0.832
+efaea9d26730376,May Mobility + Toyota Motor Engineering & Manufacturing,0.016
+f055ebc4395a187,Transdev Alternative Services + Waymo LLC,0.789
+f3f7d49a496c366,Transdev Alternative Services + Waymo LLC,0.92
+f4d487ba374fe26,Transdev Alternative Services + Waymo LLC,0.818
+f6229ea9faa4204,Transdev Alternative Services + Waymo LLC,0.946
+f96aa95fcd96be5,Argo AI + Ford Motor Company,0.921
+f9f2c224be8a261,Transdev Alternative Services + Waymo LLC,0.918
+fa194d70fbd9972,Transdev Alternative Services + Waymo LLC,0.802
+fb946bdabf49687,Transdev Alternative Services + Waymo LLC,0.864
+fcbf7f3b607c02b,"Mercedes-Benz USA, LLC + NVIDIA CORP",0.345
+fdceba88754ba36,Hyundai Motor America + Motional,0.102

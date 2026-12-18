@@ -1,0 +1,12 @@
+[project]
+name = "same-crash-three-stories"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

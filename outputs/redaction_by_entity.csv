@@ -1,0 +1,26 @@
+era,Reporting Entity,reports,redacted_pct,median_words
+2021-2025,Waymo LLC,1116,10.3,139.0
+2021-2025,Cruise LLC,155,92.9,97.0
+2021-2025,"General Motors, LLC",149,100.0,143.0
+2021-2025,Transdev Alternative Services,140,3.6,145.0
+2021-2025,"Zoox, Inc.",94,2.1,90.5
+2021-2025,May Mobility,28,0.0,95.5
+2021-2025,PACCAR Incorporated,21,9.5,102.0
+2021-2025,Argo AI,20,85.0,11.5
+2021-2025,"Aurora Operations, Inc.",17,0.0,76.0
+2021-2025,Ford Motor Company,17,88.2,28.0
+2021-2025,Motional,14,71.4,149.0
+2021-2025,Hyundai Motor America,13,46.2,168.0
+2021-2025,WeRide Corp,12,0.0,100.5
+2021-2025,"Beep, Inc.",10,10.0,126.0
+2021-2025,Kodiak Robotics,8,50.0,159.0
+2021-2025,Nuro,8,0.0,77.5
+2021-2025,Pony.ai,8,0.0,115.5
+current,Waymo LLC,1441,0.1,153.0
+current,"Zoox, Inc.",93,0.0,105.0
+current,Avride Inc.,89,0.0,109.0
+current,"Tesla, Inc.",43,34.9,62.0
+current,May Mobility,21,0.0,155.0
+current,Motional,16,25.0,150.5
+current,"Aurora Operations, Inc.",8,0.0,136.0
+current,Nuro,8,0.0,74.5
